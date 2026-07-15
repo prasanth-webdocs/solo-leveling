@@ -3754,6 +3754,8 @@
         // Gain stat XP
         gainStatXP(m.cat, m.diff);
 
+        gameData.missions = gameData.missions.filter(x => x.id !== id);
+
         saveData();
         showXpGain(m.xp);
         showNotification('MISSION COMPLETE', `+${m.xp} XP EARNED`, 'green');
